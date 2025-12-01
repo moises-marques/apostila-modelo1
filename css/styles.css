@@ -10,7 +10,7 @@ header {
     background: #ffffff;
     padding: 15px;
     display: flex;
-    justify-content: flex-end;
+    justify-content: center;
     box-shadow: 0 2px 5px rgba(0,0,0,0.1);
 }
 
@@ -21,6 +21,14 @@ header {
     text-decoration: none;
     border-radius: 8px;
     font-size: 14px;
+}
+
+@media (max-width: 480px) {
+    .nav-buttons a {
+        padding: 8px 10px;   /* padding menor, principalmente horizontal */
+        font-size: 12px;     /* fonte menor para caber lado a lado */
+        background: #007bff; /* mantém o mesmo azul */
+    }
 }
 
 main {
@@ -93,7 +101,70 @@ audio {
 }
 
 /* ---------------------------------------------
-          CSS DA PÁGINA 2 (BLOCO CINZA)
+      SIMPLE PRESENT — PÁGINA 2 (BLOCO PRINCIPAL)
+---------------------------------------------- */
+
+.simple-present-detailed {
+    background: #f2f2f2;
+    padding: 25px;
+    border-radius: 12px;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.12);
+    max-width: 800px;
+    margin: 30px auto;
+    line-height: 1.6;
+}
+
+h2 {
+   color: #333;
+}
+
+h3 {
+   
+    color: #444;
+}
+
+p {
+    
+    color: #333;
+   
+}
+
+ul {
+    color: #333;
+}
+
+ul li {
+    color: #333;
+}
+
+                         /* RESPONSIVO — CORRIGIDO simple-present-detailed */
+
+@media (max-width: 600px) {
+    main {
+    padding: 20px;
+    }
+
+    .page {
+        background: #fff;
+        padding: 20px;
+        border-radius: 12px;
+        max-width: 800px;
+        margin: auto;
+        box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+    }
+
+    h2 {
+        color: #333;
+    }
+
+    h3 {
+        color: #333;
+    }
+}
+
+
+/* ---------------------------------------------
+                PÁGINA 2 Simple Present Explicação rápida 
 ---------------------------------------------- */
 
 .english-content {
@@ -106,7 +177,7 @@ audio {
     line-height: 1.6;
 }
 
-.english-content h2 {
+h2 {
     margin-top: 0;
     text-align: center;
     font-size: 24px;
@@ -128,15 +199,20 @@ audio {
     font-size: 16px;
 }
 
-/* Responsivo */
+          /* Responsivo english-contentPÁGINA 2 Simple Present Explicação rápida */
+
 @media (max-width: 768px) {
-    .english-content {
-        width: 100%;
-        padding: 15px;
-        border-radius: 10px;
-        margin-left: 0;
-        margin-right: 0;
-        max-width: 330px;
+    main {
+    padding: 20px;
+    }
+
+    .page {
+        background: #fff;
+        padding: 20px;
+        border-radius: 12px;
+        max-width: 800px;
+        margin: auto;
+        box-shadow: 0 2px 10px rgba(0,0,0,0.1);
     }
 
     .english-content h2 {
@@ -149,86 +225,19 @@ audio {
     }
 }
 
-/* ---------------------------------------------
-      SIMPLE PRESENT — PÁGINA 2 (BLOCO PRINCIPAL)
----------------------------------------------- */
 
-.simple-present-detailed {
-    background: #f5f5f5;
-    padding: 25px;
-    border-radius: 12px;
-    box-shadow: 0 3px 10px rgba(0,0,0,0.15);
-    margin-top: 30px;
-    margin-bottom: 30px;
-    width: 90%;
-    max-width: 900px;
-    margin-left: auto;
-    margin-right: auto;
-}
-
-.simple-present-detailed h2 {
-    text-align: center;
-    margin-bottom: 15px;
-    color: #333;
-}
-
-.simple-present-detailed h3 {
-    margin-top: 18px;
-    margin-bottom: 10px;
-    color: #444;
-}
-
-.simple-present-detailed p {
-    line-height: 1.6;
-    color: #333;
-    margin-bottom: 12px;
-}
-
-.simple-present-detailed ul {
-    padding-left: 20px;
-    margin-bottom: 15px;
-}
-
-.simple-present-detailed ul li {
-    margin-bottom: 6px;
-    color: #222;
-}
-
-/* RESPONSIVO — CORRIGIDO */
-@media (max-width: 768px) {
-    .simple-present-detailed {
-        width: 100%;
-        padding: 15px;
-        border-radius: 10px;
-        margin-left: 0;
-        margin-right: 0;
-        max-width: 330px;
-    }
-
-    .simple-present-detailed h2 {
-        font-size: 1.3rem;
-    }
-
-    .simple-present-detailed h3 {
-        font-size: 1.15rem;
-    }
-}
-
-/* ---------------------------------------------
-      SIMPLE PAST — PÁGINA 3 (BLOCO PRINCIPAL)
----------------------------------------------- */
+                    /* ---------------------------------------------
+                        SIMPLE PAST — PÁGINA 3 (BLOCO PRINCIPAL)
+                    ---------------------------------------------- */
 
 .simple-past-detailed {
-    background: #f5f5f5;
+    background: #f2f2f2;
     padding: 25px;
     border-radius: 12px;
-    box-shadow: 0 3px 10px rgba(0,0,0,0.15);
-    margin-top: 30px;
-    margin-bottom: 30px;
-    width: 90%;
-    max-width: 900px;
-    margin-left: auto;
-    margin-right: auto;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.12);
+    max-width: 800px;
+    margin: 30px auto;
+    line-height: 1.6;
 }
 
 .simple-past-detailed h2 {
@@ -266,23 +275,33 @@ audio {
     text-align: center;
 }
 
-/* RESPONSIVO — CORRIGIDO */
-@media (max-width: 768px) {
-    .simple-past-detailed {
-        width: 100%;
-        padding: 15px;
-        border-radius: 10px;
-        margin-left: 0;
-        margin-right: 0;
-        max-width: 330px;
+             /* RESPONSIVO SIMPLE PAST — PÁGINA 3 (BLOCO PRINCIPAL) */
+
+@media (max-width: 600px) {
+    main {
+    padding: 20px;
     }
 
-    .simple-present-detailed h2 {
-        font-size: 1.3rem;
+    .page {
+        background: #fff;
+        padding: 20px;
+        border-radius: 12px;
+        max-width: 800px;
+        margin: auto;
+        box-shadow: 0 2px 10px rgba(0,0,0,0.1);
     }
 
-    .simple-present-detailed h3 {
-        font-size: 1.15rem;
+    h1{
+    color: #333;
+    text-align: center;
+}
+
+    h2 {
+        color: #333;
+    }
+
+    h3 {
+        color: #333;
     }
 }
 
